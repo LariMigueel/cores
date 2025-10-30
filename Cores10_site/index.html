@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cores10 — Plataforma Social</title>
+  <meta name="description" content="Cores10 — Interface demonstrativa para entrega de CSS avançado.">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/utilities.css">
+</head>
+<body class="site">
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-grid">
+      <div class="brand">
+        <img src="images/logo.svg" alt="Logo Cores10" class="logo" width="64" height="64">
+        <div>
+          <h1 class="site-title">Cores10</h1>
+          <p class="tagline">Design system & impacto social</p>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="menu">☰</button>
+        <ul class="menu" id="menu">
+          <li><a href="index.html">Início</a></li>
+          <li class="has-sub">
+            <button class="sub-toggle" aria-expanded="false">Projetos ▾</button>
+            <ul class="submenu" aria-label="Submenu projetos">
+              <li><a href="projetos.html#educacao">Educação</a></li>
+              <li><a href="projetos.html#saude">Saúde</a></li>
+              <li><a href="projetos.html#meioambiente">Meio Ambiente</a></li>
+            </ul>
+          </li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section class="hero grid-12" aria-labelledby="hero-title">
+      <div class="col-7">
+        <h2 id="hero-title">Interface visual profissional com Design System</h2>
+        <p class="lead">Esta entrega demonstra um sistema de design completo: variáveis CSS, paleta de 8+ cores, tipografia hierárquica, sistema de grid 12 colunas, 5 breakpoints, componentes e interações.</p>
+        <p><a class="btn" href="projetos.html">Explorar projetos</a> <a class="btn alt" href="cadastro.html">Quero participar</a></p>
+      </div>
+      <div class="col-5">
+        <div class="card elevated">
+          <h3>Chamada rápida</h3>
+          <p>Adote boas práticas de acessibilidade, responsividade e organização modular de CSS.</p>
+          <div class="badges">
+            <span class="badge">WCAG AA</span>
+            <span class="badge">12-cols</span>
+            <span class="badge">5 breakpoints</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-12" aria-labelledby="cards-title">
+      <h2 id="cards-title">Projetos em destaque</h2>
+      <div class="cards">
+        <article class="project-card col-4">
+          <img src="images/thumb1.svg" alt="" aria-hidden="true" class="card-media">
+          <div class="card-body">
+            <h3>Educar +</h3>
+            <p>Reforço escolar e oficinas profissionais para jovens.</p>
+            <div class="card-meta"><span class="tag">Educação</span> <span class="meta">Início: 2025</span></div>
+            <div class="card-actions">
+              <button class="btn small">Ver</button>
+              <button class="btn ghost small" data-toast="Interessado em Educar +">Me inscrever</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card col-4">
+          <img src="images/thumb2.svg" alt="" aria-hidden="true" class="card-media">
+          <div class="card-body">
+            <h3>Saúde Itinerante</h3>
+            <p>Campanhas de saúde e educação preventiva.</p>
+            <div class="card-meta"><span class="tag blue">Saúde</span> <span class="meta">Início: 2024</span></div>
+            <div class="card-actions">
+              <button class="btn small">Ver</button>
+              <button class="btn ghost small" data-toast="Interessado em Saúde Itinerante">Me inscrever</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card col-4">
+          <img src="images/thumb3.svg" alt="" aria-hidden="true" class="card-media">
+          <div class="card-body">
+            <h3>Verde Vivo</h3>
+            <p>Recuperação de áreas verdes e hortas comunitárias.</p>
+            <div class="card-meta"><span class="tag green">Meio Ambiente</span> <span class="meta">Início: 2023</span></div>
+            <div class="card-actions">
+              <button class="btn small">Ver</button>
+              <button class="btn ghost small" data-toast="Interessado em Verde Vivo">Me inscrever</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="grid-12" aria-labelledby="components">
+      <h2 id="components">Componentes de interface</h2>
+      <div class="component-showcase">
+        <div>
+          <h3>Alertas</h3>
+          <div class="alerts">
+            <div class="alert info">Informação: Plataforma em modo de demonstração.</div>
+            <div class="alert success">Sucesso: Cadastro salvo (simulado).</div>
+            <div class="alert warning">Atenção: Verifique campos obrigatórios.</div>
+            <div class="alert error">Erro: Serviço indisponível.</div>
+          </div>
+        </div>
+
+        <div>
+          <h3>Modal</h3>
+          <p><button class="btn" id="open-modal">Abrir modal</button></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <h4>Cores10</h4>
+        <p>Prototype & ensino — estrutura modular de CSS e componentes.</p>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <p><a href="mailto:contato@cores10.org">contato@cores10.org</a></p>
+      </div>
+      <div>
+        <h4>Recursos</h4>
+        <p><a href="docs/README.md">README e instruções (docs)</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal structure -->
+  <div class="modal" id="demo-modal" role="dialog" aria-hidden="true" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close" aria-label="Fechar">✕</button>
+      <h3 id="modal-title">Modal de demonstração</h3>
+      <p>Este é um modal simples implementado para a entrega. Pode conter textos, formulários ou confirmações.</p>
+    </div>
+  </div>
+
+  <!-- Toast container -->
+  <div id="toasts" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

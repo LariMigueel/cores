@@ -1,0 +1,10 @@
+
+/* small utilities */
+.text-center{text-align:center}
+.mt-8{margin-top:8px}
+.mt-16{margin-top:16px}
+
+/* Accessibility: high contrast focus */
+:focus{outline-offset:3px}
+.skip-link{position:absolute;left:-999px}
+.skip-link:focus{left:1rem;top:1rem;padding:8px;background:var(--c-warning);color:#000}
